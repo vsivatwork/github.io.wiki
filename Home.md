@@ -4,8 +4,8 @@ This page is intended to serve as a go to place to understand frequently used li
 
 Here, I plan to update the pages with brief description of each method/function or library with 
 
-i) Description of the function  
-ii) What inputs are required , and the expected output 
-iii) When and how to use it 
-iv) A brief description of how it functions, and its potential use 
+1.Description of the function 
+2. What inputs are required , and the expected output
+3. When and how to use it
+4. A brief description of how it functions, and its potential use 
 
