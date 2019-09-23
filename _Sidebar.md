@@ -1,13 +1,13 @@
-Scripting Languages
+# Scripting Languages
 Python 
 Unix/Bash
 PySpark 
-Big Data Processing Frameworks 
+# Big Data Processing Frameworks 
  HTCondor 
  Dask 
  Spark
  Hadoop 
-Modeling Methodologies 
+# Modeling Methodologies 
  Supervised 
  UnSupervised 
 
